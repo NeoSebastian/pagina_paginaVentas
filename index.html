@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ElectroShop | Tienda Tech Moderna</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-container">
+        <div class="logo">⚡ ElectroShop</div>
+        <ul class="nav-menu">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#">Ofertas</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Buscar productos...">
+            <button id="searchBtn">🔍</button>
+        </div>
+        <div style="display: flex; gap: 0.8rem; align-items: center;">
+            <button id="darkModeToggle" class="dark-mode-btn" aria-label="Modo oscuro">🌙</button>
+            <div class="cart-icon" id="cartIcon">
+                🛒 <span class="cart-count" id="cartCounter">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Innovación sin límites</h1>
+            <p>Los mejores gadgets, tecnología de punta y envíos gratis en compras mayores a $50.</p>
+            <button class="btn-primary" id="heroShopBtn">Comprar Ahora →</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/1164/1164604.png" alt="hero tech">
+        </div>
+    </div>
+
+    <!-- Categorías -->
+    <div id="categorias">
+        <h2 class="section-title">⚡ Categorías Destacadas</h2>
+        <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+
+    <!-- Productos -->
+    <div id="productos">
+        <h2 class="section-title">🔥 Productos más vendidos</h2>
+        <div class="products-grid" id="productsContainer"></div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>ElectroShop</h4>
+            <p>Tu tienda tecnológica de confianza. Calidad y vanguardia.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Enlaces rápidos</h4>
+            <p>Ofertas</p>
+            <p>Nuevos lanzamientos</p>
+            <p>Soporte</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>📞 +57 300 123 4567</p>
+            <p>✉️ hola@electroshop.co</p>
+        </div>
+        <div class="footer-col">
+            <h4>Síguenos</h4>
+            <div class="social-icons">
+                <span>📘</span> <span>📸</span> <span>🐦</span> <span>🎵</span>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2025 ElectroShop - Todos los derechos reservados | Ecommerce Demo
+    </div>
+</footer>
+
+<!-- CARRITO LATERAL MODAL -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>🛒 Mi Carrito</h3>
+        <button class="close-cart" id="closeCartBtn">✖</button>
+    </div>
+    <div class="cart-items" id="cartItemsList">
+        <p style="text-align:center; color: gray;">El carrito está vacío</p>
+    </div>
+    <div class="cart-total" id="cartTotalPrice">Total: $0</div>
+    <button class="btn-checkout" id="checkoutBtn">Finalizar Compra (Demo)</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
